@@ -42,4 +42,4 @@ Python 3.12, FastAPI, SQLAlchemy, pytest, Ruff, GitHub Actions, Docker.
 
 ## Автор
 
-Прізвище Ім’я, група ___
+Мельник Олександр Володимирович 31-ІП
